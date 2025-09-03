@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* small helpers */
+:root {
+    --hero-height: min(85vh, 700px)
+}
